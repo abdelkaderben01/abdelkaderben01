@@ -1,40 +1,33 @@
-# Salut, moi c’est Abdelkader Benyacoub 👋
+<h1 align="center">Salut, moi c’est Abdelkader Benyacoub 👋</h1>
+<h3 align="center">Master MIAGE / SID • Software Engineering • Data • Cloud • Microservices</h3>
 
-🎓 Étudiant en **Master MIAGE / SID**  
-💼 Alternant / Ingénieur logiciel orienté **développement, data et systèmes d'information**  
-🌍 Basé en France | Originaire du Maroc  
-🚀 Passionné par le **développement logiciel**, la **data**, le **cloud**, les **architectures microservices** et la **conception de solutions concrètes**
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3200&pause=900&color=2F81F7&center=true&vCenter=true&width=950&lines=%C3%89tudiant+en+Master+MIAGE+%2F+SID;D%C3%A9veloppement+logiciel+%E2%80%A2+Data+%E2%80%A2+Cloud;Java+%E2%80%A2+Python+%E2%80%A2+React+%E2%80%A2+Docker+%E2%80%A2+Kubernetes;Construire+des+solutions+utiles%2C+propres+et+scalables" alt="Typing SVG" />
+</p>
 
 ---
 
 ## À propos de moi
 
-Je développe des projets autour de plusieurs domaines complémentaires :
+Je suis **Abdelkader Benyacoub**, étudiant en **Master MIAGE / SID**, passionné par le **développement logiciel**, la **data**, le **cloud**, les **architectures microservices** et la conception de solutions techniques à forte valeur ajoutée.
 
-- **Développement backend et frontend**
-- **Architecture logicielle et microservices**
-- **Data engineering, data analysis et visualisation**
-- **Cloud, conteneurisation et déploiement**
-- **Intégration, automatisation et CI/CD**
-- **Systèmes d'information et qualité logicielle**
-
-J’aime concevoir des applications utiles, structurées et évolutives, en combinant :
-- une **bonne architecture**
-- des **technologies modernes**
-- une **logique métier claire**
-- une **documentation propre**
-- une **vision orientée utilisateur et performance**
+J’aime construire des applications **robustes**, **maintenables** et **évolutives**, en combinant :
+- une architecture claire
+- des technologies modernes
+- une logique métier bien pensée
+- une documentation propre
+- une approche orientée performance et usage réel
 
 ---
 
 ## Ce que je fais actuellement
 
 - Développement d’applications **full stack**
-- Mise en place d’architectures **microservices**
+- Conception d’architectures **microservices**
 - Intégration de solutions **Docker / Kubernetes**
-- Conception de pipelines **data**
-- Visualisation de données et tableaux de bord
-- Automatisation de traitements et scripts techniques
+- Mise en place de pipelines **data**
+- Analyse, visualisation et exploitation de données
+- Automatisation de scripts et traitements techniques
 - Documentation technique, modélisation UML et diagrammes d’architecture
 
 ---
@@ -42,26 +35,26 @@ J’aime concevoir des applications utiles, structurées et évolutives, en comb
 ## Stack technique
 
 ### Langages
-- Java
-- Python
-- JavaScript
-- TypeScript
-- SQL
-- Bash / Shell
-- HTML / CSS
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css,bash" />
+</p>
 
 ### Backend
-- Spring Boot
-- Quarkus
-- Node.js
-- REST API
-- Microservices
-- JWT / Sécurité applicative
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs" />
+</p>
+
+- Quarkus  
+- REST API  
+- JWT / Sécurité applicative  
+- Microservices  
+- Clean Architecture  
 
 ### Frontend
-- React
-- Vite
-- Tailwind CSS
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind" />
+</p>
+
 - JavaFX
 
 ### Data / BI / Analyse
@@ -70,27 +63,28 @@ J’aime concevoir des applications utiles, structurées et évolutives, en comb
 - Scikit-learn
 - Power BI
 - Excel
-- Analyse de données
 - Préparation, nettoyage et transformation des données
 - KPI, reporting et visualisation
 
 ### Bases de données
-- PostgreSQL
-- MySQL
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
+</p>
+
 - Neo4j
-- MongoDB
 - H2
 
 ### DevOps / Cloud / Infra
-- Docker
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,gitlab,maven" />
+</p>
+
 - Docker Compose
-- Kubernetes
 - Minikube
 - Traefik
 - Keycloak
 - Consul
 - GitLab CI/CD
-- Git / GitHub / GitLab
 
 ### Messaging / Intégration
 - RabbitMQ
@@ -100,11 +94,9 @@ J’aime concevoir des applications utiles, structurées et évolutives, en comb
 - UML
 - PlantUML
 - Mermaid
-- Maven
 - JUnit
 - Cypress
 - Tests d’intégration
-- Clean Architecture
 - Documentation technique
 
 ---
@@ -112,7 +104,7 @@ J’aime concevoir des applications utiles, structurées et évolutives, en comb
 ## Domaines sur lesquels je travaille
 
 ### Développement logiciel
-Je conçois des applications robustes avec une attention particulière portée à :
+Je conçois des applications avec une attention particulière portée à :
 - la structure du code
 - la maintenabilité
 - la séparation des responsabilités
@@ -149,19 +141,3 @@ Java • Spring Boot • Quarkus • Python • React • TypeScript • JavaScr
 SQL • PostgreSQL • Neo4j • MongoDB • Docker • Kubernetes • RabbitMQ
 MQTT • Tailwind CSS • JavaFX • GitLab CI/CD • Keycloak • Traefik • Maven
 PlantUML • Mermaid • Power BI • Bash • REST API
-```
-
----
-
-## Contact
-- Email : (à ajouter)
-- LinkedIn : (à ajouter)
-- Site / Portfolio : (à ajouter)
-
----
-
-Si tu veux, je peux :
-- ajouter des badges (LinkedIn, email, languages),
-- générer une version anglaise,
-- ajouter une section "Projets en vedette" avec 2–3 projets et liens,
-- ou créer automatiquement le dépôt README (si tu me donnes l'accès à ton repo ou veux que je te guide pas à pas).
